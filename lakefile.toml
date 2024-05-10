@@ -1,0 +1,6 @@
+name = "regex"
+version = "0.1.0"
+defaultTargets = ["Regex"]
+
+[[lean_lib]]
+name = "Regex"
